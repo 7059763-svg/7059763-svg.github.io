@@ -16,29 +16,29 @@ var init = function (window) {
     ///////////////////
     // PROGRAM SETUP //
     ///////////////////
-   
+
     // TODO 1 : Declare and initialize our variables
     var circles = [];
 
     // TODO 2 : Create a function that draws a circle
     function drawCircle() {
-      var circle = draw.randomCircleInArea(canvas, true, true, "#fda4a4", 2);
+      var circle = draw.randomCircleInArea(canvas, true, true, "#d01414", 2);
       physikz.addRandomVelocity(circle, canvas, 5, 5);
       view.addChild(circle);
       circles.push(circle);
     }
 
     // TODO 3 : Call the drawCircle() function
-    // drawCircle();
-    // drawCircle();
-    // drawCircle();
-    // drawCircle();
-    // drawCircle();
+    drawCircle();
+    drawCircle();
+    drawCircle();
+    drawCircle();
+    drawCircle();
 
     // TODO 7 : Use a loop to create multiple circles
-    for (var i = 0; i < 50; i++) {
-      drawCircle();
-    }
+    // for (var i = 0; i < 50; i++) {
+    //   drawCircle();
+    // }
 
     ///////////////////
     // PROGRAM LOGIC //
@@ -62,12 +62,11 @@ var init = function (window) {
       //   game.checkCirclePosition(circles[2]);
       //   game.checkCirclePosition(circles[3]);
       //   game.checkCirclePosition(circles[4]);
-
       // TODO 8 / TODO 9 : Iterate over the array
-      for (var i = 0; i < circles.length; i++) {
-        physikz.updatePosition(circles[i]);
-        game.checkCirclePosition(circles[i]);
-      }
+      // for (var i = 0; i < circles.length; i++) {
+      //   physikz.updatePosition(circles[i]);
+      //   game.checkCirclePosition(circles[i]);
+      // }
     }
 
     /* 
@@ -82,13 +81,13 @@ var init = function (window) {
       }
 
       // TODO 6 : YOUR CODE STARTS HERE //////////////////////
-      if (circle.x < 0) {
-        circle.x = canvas.width;
-      } else if (circle.y < 0) {
-        circle.y = canvas.height;
-      } else if (circle.y > canvas.height) {
-        circle.y = 0;
-      }
+      // if (circle.x < 0) {
+      //   circle.x = canvas.width;
+      // } else if (circle.y < 0) {
+      //   circle.y = canvas.height;
+      // } else if (circle.y > canvas.height) {
+      //   circle.y = 0;
+      // }
 
       // YOUR TODO 6 CODE ENDS HERE //////////////////////////
     };

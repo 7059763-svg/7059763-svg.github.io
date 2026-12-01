@@ -24,23 +24,48 @@ function moveScenery() {
 
 function generateLevel() {
   // TODO 3: Generate the current level's game objects
-  
+  for (var i = 0; i < currentLevel.gameObjects.length; i++) {
+    var gameObject = currentLevel.gameObjects[i];
+    create(gameObject);
+  }
 }
 
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
+  if (obj.type === "obstacle") {
+    // Call the obstacle creation function listed in README.md (e.g., createObstacle(obj))
+  } else if (obj.type === "enemy") {
+    // Call the enemy creation function listed in README.md
+  } else if (obj.type === "reward") {
+    // Call the reward creation function listed in README.md
+  }
 }
 
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
+   var matchingObjects = [];
+
+  for (var i = 0; i < gameObjects.length; i++) {
+    if (gameObjects[i].type === type) {
+      matchingObjects.push(gameObjects[i]);
+    }
+  }
+
+  return matchingObjects;
 }
 
 function moveGameObjects(objectList) {
   // TODO 6: Move all game objects of a single type based on speeds
+  for (var i = 0; i < objectList.length; i++) {
+    var currentObject = objectList[i];
+    currentObject.x += currentObject.speed;
+    currentObject.x -= levelSpeed;
+  }
 }
 
 function handleProjectileCollisions() {
   // TODO 8: Handle collisions between projectiles and enemies
+  
 }
 
 function handleHallebotGenericCollisions() {
